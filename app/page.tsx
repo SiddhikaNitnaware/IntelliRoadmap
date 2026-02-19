@@ -38,6 +38,28 @@ export default function Home() {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
+  const generateWithAI = async (skill: string) => {
+    try {
+      const res = await fetch("/api/generate", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ skill }),
+      });
+
+      if (!res.ok) {
+        alert("AI generation failed");
+        return;
+      }
+
+      const data = await res.json();
+      setRoadmap(data);
+    } catch {
+      alert("Error generating roadmap");
+    }
+  };
+
   return (
     <main className="min-h-screen bg-slate-900 text-white p-10">
       <h1 className="text-3xl font-bold mb-6">
@@ -57,18 +79,32 @@ export default function Home() {
         />
 
         {showDropdown && skillInput && filteredSkills.length > 0 && (
-          <div className="absolute w-full bg-slate-800 border border-slate-600 mt-1 rounded shadow-lg z-10">
-            {filteredSkills.map((skill) => (
-              <div
-                key={skill.key}
-                onClick={() => handleSelect(skill)}
-                className="px-4 py-2 hover:bg-indigo-600 cursor-pointer transition-colors"
-              >
-                {skill.name}
-              </div>
-            ))}
-          </div>
-        )}
+  <div className="absolute w-full bg-slate-800 border border-slate-600 mt-1 rounded shadow-lg z-10 fade-in-dropdown">
+    {filteredSkills.map((skill) => (
+      <div
+        key={skill.key}
+        onClick={() => handleSelect(skill)}
+        className="px-4 py-2 hover:bg-indigo-600 cursor-pointer transition-colors"
+      >
+        {skill.name}
+      </div>
+    ))}
+  </div>
+)}
+
+{showDropdown && skillInput && filteredSkills.length === 0 && (
+  <div className="absolute w-full bg-slate-800 border border-slate-600 mt-1 rounded shadow-lg z-10 fade-in-dropdown px-4 py-2">
+    <div
+      onClick={() => {
+        setShowDropdown(false);
+        generateWithAI(skillInput);
+      }}
+      className="cursor-pointer hover:text-indigo-400"
+    >
+      Generate "{skillInput}" with AI
+    </div>
+  </div>
+)}
       </div>
 
       {roadmap && <RoadmapNode node={roadmap} />}
