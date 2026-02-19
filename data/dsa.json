@@ -1,0 +1,74 @@
+{
+  "id": "dsa",
+  "title": "Data Structures & Algorithms",
+  "children": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "children": [
+        {
+          "id": "basics",
+          "title": "Programming Fundamentals",
+          "children": [
+            { "id": "time-complexity", "title": "Time & Space Complexity" },
+            { "id": "big-o", "title": "Big-O Notation" }
+          ]
+        },
+        {
+          "id": "arrays-strings",
+          "title": "Arrays & Strings",
+          "children": [
+            { "id": "array-operations", "title": "Array Operations" },
+            { "id": "two-pointer", "title": "Two Pointer Technique" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "children": [
+        {
+          "id": "linkedlist-stack-queue",
+          "title": "Linked List / Stack / Queue",
+          "children": [
+            { "id": "linked-list", "title": "Linked List" },
+            { "id": "stack", "title": "Stack" },
+            { "id": "queue", "title": "Queue" }
+          ]
+        },
+        {
+          "id": "recursion",
+          "title": "Recursion",
+          "children": [
+            { "id": "recursion-basics", "title": "Recursion Concepts" },
+            { "id": "backtracking", "title": "Backtracking" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "children": [
+        {
+          "id": "trees-graphs",
+          "title": "Trees & Graphs",
+          "children": [
+            { "id": "binary-tree", "title": "Binary Trees" },
+            { "id": "bst", "title": "Binary Search Tree" },
+            { "id": "graph-traversal", "title": "BFS & DFS" }
+          ]
+        },
+        {
+          "id": "dp",
+          "title": "Dynamic Programming",
+          "children": [
+            { "id": "dp-basics", "title": "DP Concepts" },
+            { "id": "memoization", "title": "Memoization & Tabulation" }
+          ]
+        }
+      ]
+    }
+  ]
+}

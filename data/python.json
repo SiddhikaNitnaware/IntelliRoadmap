@@ -1,0 +1,75 @@
+{
+  "id": "python",
+  "title": "Python",
+  "children": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "children": [
+        {
+          "id": "basics",
+          "title": "Python Basics",
+          "children": [
+            { "id": "variables", "title": "Variables & Data Types" },
+            { "id": "operators", "title": "Operators" },
+            { "id": "input-output", "title": "Input / Output" }
+          ]
+        },
+        {
+          "id": "control-flow",
+          "title": "Control Flow",
+          "children": [
+            { "id": "if-else", "title": "Conditional Statements" },
+            { "id": "for-loop", "title": "For Loop" },
+            { "id": "while-loop", "title": "While Loop" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "children": [
+        {
+          "id": "oop",
+          "title": "Object-Oriented Programming",
+          "children": [
+            { "id": "classes", "title": "Classes & Objects" },
+            { "id": "inheritance", "title": "Inheritance" },
+            { "id": "polymorphism", "title": "Polymorphism" }
+          ]
+        },
+        {
+          "id": "modules",
+          "title": "Modules & Packages",
+          "children": [
+            { "id": "imports", "title": "Import System" },
+            { "id": "pip", "title": "Using pip" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "children": [
+        {
+          "id": "async",
+          "title": "Async Programming",
+          "children": [
+            { "id": "async-await", "title": "async / await" },
+            { "id": "event-loop", "title": "Event Loop" }
+          ]
+        },
+        {
+          "id": "performance",
+          "title": "Performance Optimization",
+          "children": [
+            { "id": "profiling", "title": "Profiling Code" },
+            { "id": "optimization", "title": "Optimization Techniques" }
+          ]
+        }
+      ]
+    }
+  ]
+}

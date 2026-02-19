@@ -1,0 +1,72 @@
+{
+  "id": "webdev",
+  "title": "Web Development",
+  "children": [
+    {
+      "id": "beginner",
+      "title": "Beginner",
+      "children": [
+        {
+          "id": "html-css",
+          "title": "HTML & CSS",
+          "children": [
+            { "id": "html-basics", "title": "HTML Structure" },
+            { "id": "css-basics", "title": "CSS Styling" }
+          ]
+        },
+        {
+          "id": "javascript",
+          "title": "JavaScript Basics",
+          "children": [
+            { "id": "js-variables", "title": "Variables & Functions" },
+            { "id": "dom", "title": "DOM Manipulation" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate",
+      "title": "Intermediate",
+      "children": [
+        {
+          "id": "react",
+          "title": "React",
+          "children": [
+            { "id": "components", "title": "Components" },
+            { "id": "hooks", "title": "Hooks" }
+          ]
+        },
+        {
+          "id": "node",
+          "title": "Node.js & Express",
+          "children": [
+            { "id": "rest-api", "title": "REST APIs" },
+            { "id": "middleware", "title": "Middleware" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "title": "Advanced",
+      "children": [
+        {
+          "id": "auth",
+          "title": "Authentication",
+          "children": [
+            { "id": "jwt", "title": "JWT" },
+            { "id": "oauth", "title": "OAuth" }
+          ]
+        },
+        {
+          "id": "deployment",
+          "title": "Deployment",
+          "children": [
+            { "id": "vercel", "title": "Deploying on Vercel" },
+            { "id": "docker", "title": "Docker Basics" }
+          ]
+        }
+      ]
+    }
+  ]
+}
